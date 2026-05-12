@@ -1,0 +1,4 @@
+model,accuracy,f1_macro,f1_weighted,roc_auc_macro,roc_auc_weighted
+GCN,0.8200,0.8079,0.8222,0.9678,0.9627
+GAT,0.7810,0.7772,0.7826,0.9605,0.9486
+GraphSAGE,0.7830,0.7805,0.7855,0.9649,0.9603
